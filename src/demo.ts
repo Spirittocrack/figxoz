@@ -1,0 +1,12 @@
+// 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+/**
+ * The bundled demo backend, as its own entry point.
+ *
+ * `createDemoAdapter()` runs the terminal against real historical OHLC and an
+ * in-browser paper-trading engine, with nothing to configure — useful for
+ * trying OpenBroker out, for tests, and as a reference implementation.
+ *
+ * It lives apart from the main entry because it carries the bundled candle
+ * data. Importing the main entry never pulls that data in.
+ */
+export { createDemoAdapter } from "./adapter/demo.ts";
